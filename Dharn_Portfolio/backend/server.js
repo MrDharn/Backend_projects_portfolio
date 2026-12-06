@@ -17,7 +17,7 @@ dns.setServers([
 //
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://dharnportfolio-8whle6znr-dharns-projects.vercel.app"
+  "https://dharnportfolio.vercel.app"
 ];
 
 app.use(
